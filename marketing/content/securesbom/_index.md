@@ -23,6 +23,7 @@ keywords:
   <p class="sans text-xl text-gray-700 max-w-3xl mb-6">SecureSBOM gives software producers and consumers a practical way to prove SBOM authenticity, detect tampering, and support audit-ready software supply chain workflows.</p>
   <div class="flex flex-wrap gap-3">
     <a class="inline-block bg-blue-600 text-white px-5 py-3 rounded hover:bg-blue-700 duration-200" href="https://app.securesbom.com/" target="_blank" rel="noopener noreferrer">Open Portal</a>
+    <a class="inline-block border border-blue-600 text-blue-700 px-5 py-3 rounded hover:bg-blue-50 duration-200" href="https://verify.securesbom.com/?utm_source=shiftleftcyber.io&utm_medium=website&utm_campaign=securesbom-hero" target="_blank" rel="noopener noreferrer">Verify an SBOM</a>
     <a class="inline-block border border-blue-600 text-blue-700 px-5 py-3 rounded hover:bg-blue-50 duration-200" href="/contactus/?type=demo">Request Demo</a>
   </div>
 </section>
@@ -85,6 +86,7 @@ SecureSBOM focuses on the trust layer around SBOMs:
       <li><strong>Enforce</strong> policy in CI/CD, procurement, vulnerability management, or GRC workflows.</li>
       <li><strong>Reuse</strong> previously verified SBOMs when assembling larger product inventories.</li>
     </ol>
+    <p class="sans text-gray-700 mt-4 mb-0">Received a signed SBOM? <a class="text-blue-700 underline" href="https://verify.securesbom.com/?utm_source=shiftleftcyber.io&utm_medium=website&utm_campaign=securesbom-consumers" target="_blank" rel="noopener noreferrer">Verify it free in your browser</a>. The file never leaves your device.</p>
   </section>
 </div>
 

@@ -49,4 +49,5 @@ engineering teams already ship software. The goal is not another dashboard to ma
 that can be generated, verified, and acted on automatically.
 
 Explore [SecureSBOM](/securesbom/), review the [AI-BOM project](/ai-bom/), or use the
-[SecureSBOM portal](https://app.securesbom.com/) to get started.
+[SecureSBOM portal](https://app.securesbom.com/) to get started. Already have a signed SBOM?
+[Verify it for free](https://verify.securesbom.com/?utm_source=shiftleftcyber.io&utm_medium=website&utm_campaign=about).
