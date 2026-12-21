@@ -76,4 +76,5 @@ Want to learn more?
 
 - [SecureSBOM Overview](/securesbom/)
 - [Open the SecureSBOM Portal](https://app.securesbom.com/)
+- [Verify a signed SBOM for free](https://verify.securesbom.com/?utm_source=shiftleftcyber.io&utm_medium=website&utm_campaign=sigstore-comparison)
 - [Sigstore Project](https://sigstore.dev)

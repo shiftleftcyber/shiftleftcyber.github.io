@@ -94,4 +94,5 @@ Want to learn more?
 - [Read: SLSA Secures the Build. Who Secures the SBOM?](/blog/2026-09-23-slsa-secures-build-who-secures-sbom/)
 - [SecureSBOM Overview](/securesbom/)
 - [Open the SecureSBOM Portal](https://app.securesbom.com/)
+- [Verify a signed SBOM for free](https://verify.securesbom.com/?utm_source=shiftleftcyber.io&utm_medium=website&utm_campaign=slsa-guide)
 - [SLSA Project](https://slsa.dev/)

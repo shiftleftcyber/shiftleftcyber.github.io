@@ -6,8 +6,9 @@ alt: "Abstract visualization for SBOM signing convergence"
 primary_label: "Open SecureSBOM Portal"
 primary_link: "https://app.securesbom.com/"
 primary_external: true
-secondary_label: "Explore AI-BOM"
-secondary_link: "/ai-bom/"
+secondary_label: "Verify an SBOM free"
+secondary_link: "https://verify.securesbom.com/?utm_source=shiftleftcyber.io&utm_medium=website&utm_campaign=home-hero"
+secondary_external: true
 proof_points:
   - title: "SBOM Author Signature"
     description: "Support the trust expectations emerging in the 2026 SBOM minimum elements."

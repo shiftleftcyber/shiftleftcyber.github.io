@@ -78,6 +78,17 @@ optional. It is only needed when the SBOM must also be verified on its own after
 
 {{< /faq >}}
 
+{{< faq question="Can I verify a signed SBOM without an account?" >}}
+
+Yes. [SecureSBOM Verify](https://verify.securesbom.com/?utm_source=shiftleftcyber.io&utm_medium=website&utm_campaign=faq)
+is a free, browser-based verifier. Drop in a signed CycloneDX, SPDX 2.2/2.3 or AI-SBOM file and it tells you whether the
+signature is valid and, for registered SecureSBOM keys, which organisation signed it.
+
+Verification runs entirely on your device. The SBOM never leaves your browser. Signing SBOMs requires a paid
+[SecureSBOM](/securesbom/) plan.
+
+{{< /faq >}}
+
 {{< faq question="How do I verify an SBOM attestation?" >}}
 
 Verification needs three things: the attestation, the producer's public key or key ID, and the SHA-256 digest of the

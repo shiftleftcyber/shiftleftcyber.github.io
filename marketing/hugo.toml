@@ -99,10 +99,19 @@ googleAnalytics = "G-CR0HB4HF2K"
     weight = 7
 
   [[menu.main]]
+    identifier = "verify"
+    name = "Verify SBOM"
+    url = "https://verify.securesbom.com/?utm_source=shiftleftcyber.io&utm_medium=website&utm_campaign=nav"
+    weight = 8
+    [menu.main.params]
+      button = "outline"
+      external = true
+
+  [[menu.main]]
     identifier = "portal"
     name = "Portal"
     url = "https://app.securesbom.com/"
-    weight = 8
+    weight = 9
     [menu.main.params]
       button = true
       external = true
